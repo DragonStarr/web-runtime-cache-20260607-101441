@@ -1,0 +1,17 @@
+﻿node_modules/
+build/
+dist/
+coverage/
+.turbo/
+.next/
+.cache/
+.vercel/
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
